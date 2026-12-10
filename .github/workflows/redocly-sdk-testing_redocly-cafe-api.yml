@@ -1,0 +1,25 @@
+name: Publish @testing_redocly/cafe-api
+on:
+  push:
+    tags: ['@testing_redocly/cafe-api@*']
+permissions:
+  contents: read
+env:
+  REGISTRY_HOST: dev-verdaccio.redocly.host:8000
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ts-sdk
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install && npm run build
+      - env:
+          VERDACCIO_AUTH: ${{ secrets.VERDACCIO_AUTH }}
+        run: |
+          echo "//${REGISTRY_HOST}/:_auth=\${VERDACCIO_AUTH}" >> ~/.npmrc
+          npm publish --access public --registry "http://${REGISTRY_HOST}/"
