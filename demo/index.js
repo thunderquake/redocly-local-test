@@ -7,7 +7,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const demoFolder = dirname(fileURLToPath(import.meta.url));
-const releasedPackageFile = join(demoFolder, '..', 'sdk', 'package.json');
+const releasedPackageFile = join(demoFolder, '..', 'cafe-sdk', 'package.json');
 
 if (!existsSync(releasedPackageFile)) {
   console.error('The sdk folder has no SDK.');

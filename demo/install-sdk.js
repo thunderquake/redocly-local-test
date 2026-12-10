@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 const REGISTRY_URL = 'http://dev-verdaccio.redocly.host:8000/';
 
 const demoFolder = dirname(fileURLToPath(import.meta.url));
-const sdkPackageFile = join(demoFolder, '..', 'sdk', 'package.json');
+const sdkPackageFile = join(demoFolder, '..', 'cafe-sdk', 'package.json');
 
 if (!existsSync(sdkPackageFile)) {
   console.error('The sdk folder has no SDK.');
