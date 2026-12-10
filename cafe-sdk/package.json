@@ -1,0 +1,27 @@
+{
+  "type": "module",
+  "name": "@testing_redocly/cafe-api-anna",
+  "version": "0.1.0",
+  "main": "./dist/client.js",
+  "types": "./dist/client.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/client.d.ts",
+      "default": "./dist/client.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "redocly": {
+    "generatedWith": "@redocly/cli@2.90.0"
+  }
+}
