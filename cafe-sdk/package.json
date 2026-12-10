@@ -1,13 +1,21 @@
 {
   "type": "module",
   "name": "@testing_redocly/cafe-api-anna",
-  "version": "0.1.0",
-  "main": "./dist/client.js",
-  "types": "./dist/client.d.ts",
+  "version": "0.2.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "exports": {
-    ".": {
+    "./telemetry": {
+      "types": "./dist/client.telemetry.d.ts",
+      "default": "./dist/client.telemetry.js"
+    },
+    "./client": {
       "types": "./dist/client.d.ts",
       "default": "./dist/client.js"
+    },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
     }
   },
   "files": [
@@ -23,5 +31,8 @@
   },
   "redocly": {
     "generatedWith": "@redocly/cli@2.90.0"
-  }
+  },
+  "sideEffects": [
+    "./dist/index.js"
+  ]
 }
