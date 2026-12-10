@@ -1,7 +1,7 @@
-name: Publish @testing_redocly/cafe-api
+name: Publish @testing_redocly/cafe-api-anna
 on:
   push:
-    tags: ['@testing_redocly/cafe-api@*']
+    tags: ['@testing_redocly/cafe-api-anna@*']
 permissions:
   contents: read
 env:
@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: ts-sdk
+        working-directory: cafe-sdk
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
