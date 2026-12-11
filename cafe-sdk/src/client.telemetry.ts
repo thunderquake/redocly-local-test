@@ -3,7 +3,7 @@
 
 import type { Middleware, SettledCall } from './client.js';
 
-const GENERATOR_VERSION: string = '0.12.0';
+const GENERATOR_VERSION: string = '0.12.1';
 const DEFAULT_ENDPOINT = 'https://otel.cloud.redocly.com/v1/traces';
 const EVENT_TYPE = 'com.redocly.sdkUsage.aggregated';
 const SEND_TIMEOUT_MS = 3000;

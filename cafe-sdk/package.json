@@ -1,7 +1,7 @@
 {
   "type": "module",
   "name": "@testing_redocly/cafe-api-anna",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
@@ -30,7 +30,7 @@
     "typescript": "^6.0.3"
   },
   "redocly": {
-    "generatedWith": "@redocly/cli@2.90.0"
+    "generatedWith": "@redocly/cli@2.91.0"
   },
   "sideEffects": [
     "./dist/index.js"
